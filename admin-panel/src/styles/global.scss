@@ -1,0 +1,57 @@
+
+@use 'variables' as *;
+
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+:root {
+  --color-background: #{$color-background};
+  --color-foreground: #{$color-foreground};
+  --color-muted: #{$color-muted};
+  --color-muted-light: #{$color-muted-light};
+  --color-border: #{$color-border};
+  --color-primary: #{$color-primary};
+  --color-primary-hover: #{$color-primary-hover};
+  --font-sans: #{$font-sans};
+  --container-padding: #{$container-padding};
+  --container-max-width: #{$container-max-width};
+  --transition-base: #{$transition-base};
+}
+
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-sans;
+  color: $color-foreground;
+  background-color: $color-background;
+  line-height: $line-height-normal;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

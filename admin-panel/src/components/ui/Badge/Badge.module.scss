@@ -1,0 +1,49 @@
+@use '@styles/variables' as *;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0.25rem 0.625rem;
+  border-radius: $radius-full;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  white-space: nowrap;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: $radius-full;
+  flex-shrink: 0;
+}
+
+.danger {
+  background: #fef2f2;
+  color: #991b1b;
+  .dot { background: #ef4444; }
+}
+
+.warning {
+  background: #fff7ed;
+  color: #9a3412;
+  .dot { background: #f97316; }
+}
+
+.info {
+  background: #eff6ff;
+  color: #1e40af;
+  .dot { background: #3b82f6; }
+}
+
+.success {
+  background: #f0fdf4;
+  color: #166534;
+  .dot { background: #22c55e; }
+}
+
+.neutral {
+  background: $color-gray-100;
+  color: $color-gray-600;
+  .dot { background: $color-gray-400; }
+}

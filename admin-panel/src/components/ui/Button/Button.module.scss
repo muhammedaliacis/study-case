@@ -1,0 +1,124 @@
+@use '@styles/variables' as *;
+@use '@styles/mixins' as *;
+
+.button {
+  @include flex-center;
+  gap: $spacing-sm;
+  font-family: inherit;
+  font-weight: $font-weight-medium;
+  font-size: $font-size-base;
+  border: 1px solid transparent;
+  border-radius: $radius-md;
+  cursor: pointer;
+  transition: all $transition-base;
+  padding: $spacing-sm $spacing-xl;
+  text-decoration: none; 
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+
+  
+  &.primary {
+    background-color: $color-primary;
+    color: $color-white;
+    border-color: $color-primary;
+
+    @media (hover: hover) {
+      &:hover:not(:disabled) {
+        background-color: $color-white;
+        color: $color-primary;
+        border-color: $color-primary;
+        transform: translateY(-1px);
+        box-shadow: $shadow-md;
+      }
+    }
+  }
+
+  &.secondary {
+    background-color: $color-white;
+    color: $color-primary;
+    border-color: $color-gray-200;
+
+    @media (hover: hover) {
+      &:hover:not(:disabled) {
+        background-color: $color-primary;
+        border-color: $color-primary;
+        color: $color-white;
+      }
+    }
+  }
+
+  &.outline {
+    background-color: transparent;
+    color: $color-foreground;
+    border-color: $color-primary;
+
+    @media (hover: hover) {
+      &:hover:not(:disabled) {
+        background-color: $color-gray-50;
+        border-color: $color-gray-300;
+        color: $color-foreground;
+      }
+    }
+  }
+
+  &.ghost {
+    background-color: transparent;
+    color: $color-primary;
+    padding: $spacing-sm;
+
+    @media (hover: hover) {
+      &:hover:not(:disabled) {
+        background-color: $color-muted-light;
+        color: $color-primary;
+      }
+    }
+  }
+  
+  &.icon {
+    padding: $spacing-xs;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    @include flex-center;
+  }
+
+  
+  &.sm {
+    font-size: $font-size-sm;
+    padding: $spacing-xs $spacing-md;
+  }
+
+  &.lg {
+    font-size: $font-size-lg;
+    padding: $spacing-md $spacing-2xl;
+  }
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+  
+  &.sm {
+    width: 14px;
+    height: 14px;
+    border-width: 1.5px;
+  }
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

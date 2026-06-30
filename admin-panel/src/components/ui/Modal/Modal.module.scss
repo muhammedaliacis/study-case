@@ -1,0 +1,106 @@
+@use '@styles/variables' as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba($color-black, 0.45);
+  backdrop-filter: blur(3px);
+  z-index: $z-modal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-md;
+}
+
+.modal {
+  background: $color-white;
+  border-radius: $radius-2xl;
+  box-shadow: $shadow-lg;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: calc(100vh - 2 * $spacing-md);
+  overflow: hidden;
+}
+
+.sm { max-width: 380px; }
+.md { max-width: 480px; }
+.lg { max-width: 600px; }
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  padding: $spacing-md $spacing-xl;
+  border-bottom: 1px solid $color-border;
+}
+
+.iconWrap {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: $radius-lg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon_default { background: $color-gray-100;  color: $color-gray-600; }
+.icon_danger  { background: #fef2f2;           color: #dc2626; }
+.icon_success { background: #f0fdf4;           color: #16a34a; }
+.icon_warning { background: #fefce8;           color: #ca8a04; }
+
+.headerText {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  color: $color-gray-900;
+}
+
+.subtitle {
+  font-size: $font-size-sm;
+  color: $color-gray-500;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.closeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border: none;
+  border-radius: $radius-md;
+  background: none;
+  color: $color-gray-400;
+  cursor: pointer;
+  transition: background $transition-base, color $transition-base;
+
+  &:hover {
+    background: $color-gray-100;
+    color: $color-gray-700;
+  }
+}
+
+.body {
+  padding: $spacing-xl;
+  overflow-y: auto;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: $spacing-sm;
+  padding: $spacing-md $spacing-xl;
+  border-top: 1px solid $color-border;
+  background: $color-gray-50;
+}

@@ -1,0 +1,123 @@
+@use '@styles/variables' as *;
+
+.card {
+  background: $color-white;
+  border: 1px solid $color-border;
+  border-radius: $radius-xl;
+  padding: $spacing-lg $spacing-xl;
+  transition: box-shadow $transition-base;
+  height: min-content;
+
+  &:hover {
+    box-shadow: $shadow-md;
+  }
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-lg;
+}
+
+.title {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $color-gray-500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.totalPill {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $color-gray-400;
+  background: $color-gray-50;
+  border: 1px solid $color-border;
+  border-radius: $radius-full;
+  padding: 2px 10px;
+}
+
+.empty {
+  font-size: $font-size-sm;
+  color: $color-gray-400;
+  text-align: center;
+  padding: $spacing-md 0;
+  margin: 0;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  padding: $spacing-sm 0;
+
+
+  &:first-child { padding-top: 0; }
+  &:last-child  { padding-bottom: 0; }
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.label {
+  font-size: $font-size-sm;
+  color: $color-gray-500;
+  font-weight: $font-weight-normal;
+}
+
+.track {
+  height: 3px;
+  background: $color-gray-100;
+  border-radius: $radius-full;
+  overflow: hidden;
+  width: 160px;
+}
+
+.fill {
+  height: 100%;
+  border-radius: $radius-full;
+  transition: width 0.5s ease;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.count {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-semibold;
+  color: $color-gray-900;
+  line-height: 1;
+}
+
+.pct {
+  font-size: $font-size-xs;
+  color: $color-gray-400;
+}

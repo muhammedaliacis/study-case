@@ -1,0 +1,157 @@
+{
+  "common": {
+    "close": "Kapat",
+    "error": "Bir hata oluştu. Lütfen tekrar deneyin."
+  },
+  "auth": {
+    "title": "Çalışan Girişi",
+    "subtitle": "Devam etmek için kurumsal hesabınıza giriş yapın.",
+    "emailLabel": "E-posta",
+    "emailPlaceholder": "ornek@sirket.com",
+    "passwordLabel": "Şifre",
+    "passwordPlaceholder": "••••••••",
+    "submitBtn": "Giriş Yap",
+    "testAccounts": "Test hesapları",
+    "validation": {
+      "emailRequired": "E-posta zorunludur.",
+      "emailInvalid": "Geçerli bir e-posta adresi girin.",
+      "passwordRequired": "Şifre zorunludur.",
+      "passwordMin": "Şifre en az 4 karakter olmalıdır."
+    },
+    "appName": "Talep Portalı"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "myTasks": "Taleplerim",
+    "createTask": "Talep Oluştur",
+    "logout": "Çıkış Yap",
+    "menuOpen": "Menüyü aç",
+    "menuClose": "Menüyü kapat",
+    "mainMenu": "Ana menü"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "pendingStat": "Bekleyen Talepler",
+    "approvedStat": "Onaylanan",
+    "rejectedStat": "Reddedilen",
+    "loadError": "Veriler yüklenirken bir hata oluştu.",
+    "priorityChart": {
+      "title": "Öncelik dağılımı",
+      "total": "{{count}} toplam",
+      "empty": "Bekleyen talep bulunmuyor."
+    },
+    "recentActivity": {
+      "title": "Son Talep Güncellemeleri",
+      "subtitle": "Taleplerinizde yapılan son onay ve red kararları.",
+      "reviewedBy": "İnceleyen:",
+      "empty": "Henüz onaylanan veya reddedilen talebiniz bulunmuyor."
+    }
+  },
+  "tasks": {
+    "priority": {
+      "urgent": "Acil",
+      "high": "Yüksek",
+      "normal": "Normal",
+      "low": "Düşük"
+    },
+    "status": {
+      "pending": "Bekliyor",
+      "approved": "Onaylandı",
+      "rejected": "Reddedildi"
+    },
+    "loadError": "Talepler yüklenirken bir hata oluştu.",
+    "categories": {
+      "technical-support": "Teknik Destek",
+      "leave-request": "İzin Talebi",
+      "purchase": "Satın Alma",
+      "other": "Diğer"
+    },
+    "filters": {
+      "searchPlaceholder": "Başlık veya talep sahibi ara...",
+      "allPriorities": "Tüm Öncelikler",
+      "allStatuses": "Tüm Durumlar",
+      "allCategories": "Tüm Kategoriler",
+      "sortNewest": "En yeni",
+      "sortOldest": "En eski",
+      "sortNewestAria": "En eskiye göre sırala",
+      "sortOldestAria": "En yeniye göre sırala",
+      "priorityAria": "Öncelik filtrele",
+      "statusAria": "Durum filtrele",
+      "categoryAria": "Kategori filtrele",
+      "reset": "Temizle"
+    },
+    "table": {
+      "colRequest": "Talep",
+      "colOwner": "Talep Sahibi",
+      "colPriority": "Öncelik",
+      "colStatus": "Durum",
+      "colDate": "Tarih",
+      "colActions": "İşlemler",
+      "detail": "Detay",
+      "emptyTitle": "Talep bulunamadı",
+      "emptyDesc": "Filtrelerinizi değiştirmeyi deneyin."
+    },
+    "detail": {
+      "modalTitle": "Talep Detayı",
+      "owner": "Talep Sahibi",
+      "category": "Kategori",
+      "createdAt": "Oluşturulma",
+      "approvedAt": "Onaylanma",
+      "rejectedAt": "Reddedilme",
+      "description": "Açıklama",
+      "rejectionReason": "Red Sebebi"
+    },
+    "create": {
+      "newBtn": "Yeni Talep",
+      "titleLabel": "Başlık",
+      "titlePlaceholder": "Talebinizin başlığını girin...",
+      "descLabel": "Açıklama",
+      "descPlaceholder": "Talebinizi detaylı açıklayın...",
+      "priorityLabel": "Öncelik",
+      "categoryLabel": "Kategori",
+      "cancel": "İptal",
+      "confirm": "Gönder",
+      "successToast": "Talebiniz başarıyla oluşturuldu.",
+      "pageTitle": "Yeni Talep Oluştur",
+      "pageSubtitle": "Lütfen aşağıdaki formu eksiksiz doldurun.",
+      "validation": {
+        "titleRequired": "Başlık zorunludur.",
+        "titleMin": "Başlık en az 5 karakter olmalıdır.",
+        "titleMax": "Başlık en fazla 100 karakter olabilir.",
+        "descRequired": "Açıklama zorunludur.",
+        "descMin": "Açıklama en az 20 karakter olmalıdır."
+      }
+    },
+    "myTasksPage": {
+      "title": "Taleplerim",
+      "subtitle": "Oluşturduğunuz tüm talepler ve güncel durumları.",
+      "totalBadge": "{{count}} talep"
+    }
+  },
+  "pagination": {
+    "info": "{{total}} sonuçtan {{from}}–{{to}} arası gösteriliyor",
+    "prev": "Önceki sayfa",
+    "next": "Sonraki sayfa",
+    "page": "Sayfa {{n}}"
+  },
+  "errors": {
+    "unexpectedTitle": "Beklenmedik Hata",
+    "unexpectedMsg": "Bir şeyler ters gitti.",
+    "notFoundTitle": "404 - Sayfa Bulunamadı",
+    "notFoundMsg": "Aradığınız sayfa mevcut değil.",
+    "unauthorizedTitle": "401 - Yetkisiz",
+    "unauthorizedMsg": "Bu sayfayı görüntülemek için giriş yapmanız gerekiyor.",
+    "serverErrorTitle": "500 - Sunucu Hatası",
+    "serverErrorMsg": "Sunucu tarafında bir sorun yaşanıyor.",
+    "tryAgain": "Tekrar Dene",
+    "backHome": "Ana Sayfaya Dön"
+  },
+  "notFound": {
+    "label": "Hata 404",
+    "heading": "Hay Aksi!",
+    "title": "Sayfa Bulunamadı",
+    "description": "Aradığınız sayfa kaldırılmış, adı değiştirilmiş veya geçici olarak kullanılamıyor olabilir.",
+    "goBack": "Geri Dön",
+    "goHome": "Ana Sayfaya Git"
+  }
+}

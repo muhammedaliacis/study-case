@@ -1,0 +1,212 @@
+@use '@styles/variables' as *;
+@use '@styles/mixins' as *;
+
+$role-admin-bg:     #ede9fe;
+$role-admin-color:  #6d28d9;
+$role-mod-bg:       #dbeafe;
+$role-mod-color:    #1d4ed8;
+$role-viewer-bg:    $color-gray-100;
+$role-viewer-color: $color-gray-700;
+$active-bg:         #ede9fe;
+$active-color:      #6d28d9;
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: $sidebar-width;
+  background: $color-white;
+  border-right: 1px solid $color-border;
+  display: flex;
+  flex-direction: column;
+  z-index: $z-fixed;
+  transition: transform $transition-base;
+
+  @media (max-width: $breakpoint-md) {
+    transform: translateX(-100%);
+    box-shadow: $shadow-lg;
+
+    &.open {
+      transform: translateX(0);
+    }
+  }
+}
+
+.overlay {
+  display: none;
+
+  @media (max-width: $breakpoint-md) {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba($color-black, 0.4);
+    z-index: $z-overlay;
+    backdrop-filter: blur(2px);
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  padding: $spacing-lg $spacing-md;
+  border-bottom: 1px solid $color-border;
+}
+
+.logoIcon {
+  font-size: $font-size-lg;
+  color: $color-primary;
+}
+
+.logoText {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-gray-900;
+  flex: 1;
+  letter-spacing: -0.01em;
+}
+
+.closeBtn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: $color-gray-500;
+  padding: $spacing-xs;
+  border-radius: $radius-md;
+
+  &:hover {
+    background: $color-gray-100;
+  }
+
+  @media (max-width: $breakpoint-md) {
+    display: flex;
+  }
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  padding: $spacing-md;
+  border-bottom: 1px solid $color-border;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: $radius-full;
+  background: $color-primary;
+  color: $color-white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+}
+
+.userMeta {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+  min-width: 0;
+}
+
+.userName {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-gray-900;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.roleBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem $spacing-sm;
+  border-radius: $radius-full;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  width: fit-content;
+}
+
+.roleAdmin     { background: $role-admin-bg;   color: $role-admin-color; }
+.roleModerator { background: $role-mod-bg;     color: $role-mod-color; }
+.roleViewer    { background: $role-viewer-bg;  color: $role-viewer-color; }
+
+.nav {
+  flex: 1;
+  padding: $spacing-sm $spacing-xs;
+  overflow-y: auto;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  padding: $spacing-sm $spacing-sm;
+  border-radius: $radius-lg;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  color: $color-gray-500;
+  text-decoration: none;
+  transition: background $transition-base, color $transition-base;
+
+  svg {
+    flex-shrink: 0;
+  }
+
+  &:hover {
+    background: $color-gray-100;
+    color: $color-gray-900;
+  }
+
+  &.active {
+    background: $active-bg;
+    color: $active-color;
+    font-weight: $font-weight-semibold;
+  }
+}
+
+.langRow {
+  display: flex;
+  justify-content: center;
+  padding: $spacing-sm $spacing-md;
+  border-top: 1px solid $color-border;
+}
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  padding: $spacing-md $spacing-lg;
+  border-top: 1px solid $color-border;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  background: none;
+  cursor: pointer;
+  font-size: $font-size-base;
+  font-weight: $font-weight-medium;
+  color: $color-gray-500;
+  width: 100%;
+  transition: color $transition-base, background $transition-base;
+
+  &:hover {
+    color: $color-error;
+  }
+}

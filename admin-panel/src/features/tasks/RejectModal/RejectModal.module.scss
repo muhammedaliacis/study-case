@@ -1,0 +1,128 @@
+@use '@styles/variables' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+}
+
+.label {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-gray-700;
+}
+
+.required {
+  color: #dc2626;
+  margin-left: 2px;
+}
+
+.textarea {
+  width: 100%;
+  padding: $spacing-sm $spacing-md;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  font-size: $font-size-sm;
+  color: $color-gray-900;
+  resize: vertical;
+  outline: none;
+  font-family: $font-sans;
+  line-height: $line-height-normal;
+  transition: border-color $transition-base, box-shadow $transition-base;
+  box-sizing: border-box;
+
+  &::placeholder { color: $color-gray-400; }
+
+  &:focus {
+    border-color: $color-gray-400;
+    box-shadow: 0 0 0 3px rgba($color-black, 0.06);
+  }
+
+  &.hasError {
+    border-color: #dc2626;
+    &:focus { box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1); }
+  }
+}
+
+.fieldFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.error {
+  font-size: $font-size-xs;
+  color: #dc2626;
+}
+
+.charCount {
+  font-size: $font-size-xs;
+  color: $color-gray-400;
+  margin-left: auto;
+}
+
+.cancelBtn {
+  height: 38px;
+  padding: 0 $spacing-lg;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-gray-700;
+  background: $color-white;
+  cursor: pointer;
+  transition: background $transition-base;
+
+  &:hover:not(:disabled) { background: $color-gray-100; }
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+}
+
+.rejectBtn {
+  height: 38px;
+  padding: 0 $spacing-lg;
+  border: none;
+  border-radius: $radius-lg;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-white;
+  background: #dc2626;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+  transition: background $transition-base;
+
+  &:hover:not(:disabled) { background: #b91c1c; }
+  &:disabled { opacity: 0.6; cursor: not-allowed; }
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba($color-white, 0.3);
+  border-top-color: $color-white;
+  border-radius: $radius-full;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $spacing-sm;
+  width: 100%;
+
+  > * {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "common": {
+    "close": "Close",
+    "error": "An error occurred. Please try again."
+  },
+  "auth": {
+    "title": "Employee Sign In",
+    "subtitle": "Sign in to your corporate account to continue.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "example@company.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "••••••••",
+    "submitBtn": "Sign In",
+    "testAccounts": "Test accounts",
+    "validation": {
+      "emailRequired": "Email is required.",
+      "emailInvalid": "Please enter a valid email address.",
+      "passwordRequired": "Password is required.",
+      "passwordMin": "Password must be at least 4 characters."
+    },
+    "appName": "Request Portal"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "myTasks": "My Requests",
+    "createTask": "New Request",
+    "logout": "Log Out",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "mainMenu": "Main menu"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "pendingStat": "Pending Requests",
+    "approvedStat": "Approved",
+    "rejectedStat": "Rejected",
+    "loadError": "An error occurred while loading data.",
+    "priorityChart": {
+      "title": "Priority distribution",
+      "total": "{{count}} total",
+      "empty": "No pending requests."
+    },
+    "recentActivity": {
+      "title": "Recent Request Updates",
+      "subtitle": "Latest approval and rejection decisions on your requests.",
+      "reviewedBy": "Reviewed by:",
+      "empty": "No approved or rejected requests yet."
+    }
+  },
+  "tasks": {
+    "priority": {
+      "urgent": "Urgent",
+      "high": "High",
+      "normal": "Normal",
+      "low": "Low"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "loadError": "An error occurred while loading requests.",
+    "categories": {
+      "technical-support": "Technical Support",
+      "leave-request": "Leave Request",
+      "purchase": "Purchase",
+      "other": "Other"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by title or requester...",
+      "allPriorities": "All Priorities",
+      "allStatuses": "All Statuses",
+      "allCategories": "All Categories",
+      "sortNewest": "Newest",
+      "sortOldest": "Oldest",
+      "sortNewestAria": "Sort by oldest first",
+      "sortOldestAria": "Sort by newest first",
+      "priorityAria": "Filter by priority",
+      "statusAria": "Filter by status",
+      "categoryAria": "Filter by category",
+      "reset": "Clear"
+    },
+    "table": {
+      "colRequest": "Request",
+      "colOwner": "Requester",
+      "colPriority": "Priority",
+      "colStatus": "Status",
+      "colDate": "Date",
+      "colActions": "Actions",
+      "detail": "Detail",
+      "emptyTitle": "No requests found",
+      "emptyDesc": "Try changing your filters."
+    },
+    "detail": {
+      "modalTitle": "Request Detail",
+      "owner": "Requester",
+      "category": "Category",
+      "createdAt": "Created At",
+      "approvedAt": "Approved At",
+      "rejectedAt": "Rejected At",
+      "description": "Description",
+      "rejectionReason": "Rejection Reason"
+    },
+    "create": {
+      "newBtn": "New Request",
+      "titleLabel": "Title",
+      "titlePlaceholder": "Enter request title...",
+      "descLabel": "Description",
+      "descPlaceholder": "Describe your request in detail...",
+      "priorityLabel": "Priority",
+      "categoryLabel": "Category",
+      "cancel": "Cancel",
+      "confirm": "Submit",
+      "successToast": "Your request has been created successfully.",
+      "pageTitle": "Create New Request",
+      "pageSubtitle": "Please fill in the form completely.",
+      "validation": {
+        "titleRequired": "Title is required.",
+        "titleMin": "Title must be at least 5 characters.",
+        "titleMax": "Title cannot exceed 100 characters.",
+        "descRequired": "Description is required.",
+        "descMin": "Description must be at least 20 characters."
+      }
+    },
+    "myTasksPage": {
+      "title": "My Requests",
+      "subtitle": "All your submitted requests and their current status.",
+      "totalBadge": "{{count}} requests"
+    }
+  },
+  "pagination": {
+    "info": "Showing {{from}}–{{to}} of {{total}} results",
+    "prev": "Previous page",
+    "next": "Next page",
+    "page": "Page {{n}}"
+  },
+  "errors": {
+    "unexpectedTitle": "Unexpected Error",
+    "unexpectedMsg": "Something went wrong.",
+    "notFoundTitle": "404 - Page Not Found",
+    "notFoundMsg": "The page you're looking for doesn't exist.",
+    "unauthorizedTitle": "401 - Unauthorized",
+    "unauthorizedMsg": "You need to log in to view this page.",
+    "serverErrorTitle": "500 - Server Error",
+    "serverErrorMsg": "We're having trouble on our end.",
+    "tryAgain": "Try Again",
+    "backHome": "Back to Home"
+  },
+  "notFound": {
+    "label": "Error 404",
+    "heading": "Oops!",
+    "title": "Page Not Found",
+    "description": "The page you're looking for might have been removed, had its name changed, or is temporarily unavailable.",
+    "goBack": "Go Back",
+    "goHome": "Go to Home"
+  }
+}

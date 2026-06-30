@@ -1,0 +1,151 @@
+@use '@styles/variables' as *;
+
+.tableWrap {
+  border: 1px solid $color-border;
+  border-radius: $radius-xl;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: $font-size-sm;
+}
+
+.th {
+  padding: $spacing-sm $spacing-md;
+  text-align: left;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $color-gray-500;
+  background: $color-gray-50;
+  border-bottom: 1px solid $color-border;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+
+  &.thActions { text-align: right; }
+}
+
+.row {
+  border-bottom: 1px solid $color-border;
+  transition: background $transition-base;
+
+  &:last-child { border-bottom: none; }
+  &:hover { background: $color-gray-50; }
+}
+
+.tdUser { padding: $spacing-md; }
+
+.userCell {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 50%;
+  background: $color-gray-100;
+  color: $color-gray-600;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.userName {
+  font-weight: $font-weight-medium;
+  color: $color-gray-900;
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+}
+
+.selfBadge {
+  font-size: 10px;
+  font-weight: $font-weight-medium;
+  color: #1d4ed8;
+  background: #dbeafe;
+  border-radius: $radius-full;
+  padding: 1px 6px;
+}
+
+.userEmail {
+  font-size: $font-size-xs;
+  color: $color-gray-400;
+}
+
+.tdRole { padding: $spacing-md; }
+
+.roleBadge {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  padding: 3px 10px;
+  border-radius: $radius-full;
+
+  &.roleAdmin     { background: #fef9c3; color: #854d0e; }
+  &.roleModerator { background: #dbeafe; color: #1e40af; }
+  &.roleViewer    { background: $color-gray-100; color: $color-gray-600; }
+}
+
+.tdId { padding: $spacing-md; }
+
+.idText {
+  font-size: $font-size-xs;
+  color: $color-gray-400;
+  font-family: monospace;
+}
+
+.tdActions { padding: $spacing-sm $spacing-md; }
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: $spacing-xs;
+}
+
+.deleteBtn {
+  color: #dc2626 !important;
+  border-color: #fecaca !important;
+
+  &:hover:not(:disabled) {
+    background: #fee2e2 !important;
+  }
+}
+
+.skeletonRow td { padding: $spacing-md; }
+
+.skeleton {
+  display: block;
+  height: 16px;
+  background: $color-gray-100;
+  border-radius: $radius-md;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.empty {
+  padding: $spacing-2xl;
+  text-align: center;
+}
+
+.emptyTitle {
+  font-size: $font-size-sm;
+  color: $color-gray-400;
+  margin: 0;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}

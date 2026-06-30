@@ -1,0 +1,230 @@
+{
+  "common": {
+    "save": "Save",
+    "create": "Create",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "An error occurred."
+  },
+  "auth": {
+    "title": "Admin Login",
+    "subtitle": "Sign in to your account to continue.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "example@company.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "••••••••",
+    "submitBtn": "Sign In",
+    "testAccounts": "Test accounts",
+    "validation": {
+      "emailRequired": "Email is required.",
+      "emailInvalid": "Please enter a valid email address.",
+      "passwordRequired": "Password is required.",
+      "passwordMin": "Password must be at least 4 characters."
+    }
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "pendingTasks": "Pending Requests",
+    "allTasks": "All Requests",
+    "users": "Users",
+    "logout": "Log Out",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "mainMenu": "Main menu"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "pendingStat": "Pending Requests",
+    "approvedStat": "Approved Today",
+    "rejectedStat": "Rejected Today",
+    "loadError": "An error occurred while loading data.",
+    "priorityChart": {
+      "title": "Priority distribution",
+      "total": "{{count}} total",
+      "empty": "No pending requests."
+    },
+    "recentActivity": {
+      "title": "Today's Activity",
+      "empty": "No activity yet today."
+    }
+  },
+  "tasks": {
+    "priority": {
+      "urgent": "Urgent",
+      "high": "High",
+      "normal": "Normal",
+      "low": "Low"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "loadError": "An error occurred while loading requests.",
+    "allTasksPage": {
+      "title": "All Requests",
+      "subtitle": "All requests submitted to the system and their status.",
+      "totalBadge": "{{count}} requests"
+    },
+    "pendingTasksPage": {
+      "title": "Pending Requests",
+      "subtitle": "Requests awaiting your review.",
+      "totalBadge": "{{count}} requests"
+    },
+    "categories": {
+      "technical-support": "Technical Support",
+      "leave-request": "Leave Request",
+      "purchase": "Purchase",
+      "other": "Other"
+    },
+    "filters": {
+      "searchPlaceholder": "Search by title or requester...",
+      "allPriorities": "All Priorities",
+      "allStatuses": "All Statuses",
+      "allCategories": "All Categories",
+      "sortNewest": "Newest",
+      "sortOldest": "Oldest",
+      "sortNewestAria": "Sort by oldest first",
+      "sortOldestAria": "Sort by newest first",
+      "priorityAria": "Filter by priority",
+      "statusAria": "Filter by status",
+      "categoryAria": "Filter by category",
+      "reset": "Clear"
+    },
+    "table": {
+      "colRequest": "Request",
+      "colOwner": "Requester",
+      "colPriority": "Priority",
+      "colStatus": "Status",
+      "colDate": "Date",
+      "colActions": "Actions",
+      "detail": "Detail",
+      "approve": "Approve",
+      "reject": "Reject",
+      "noPermission": "You don't have permission for this action",
+      "approveAria": "Approve request {{title}}",
+      "rejectAria": "Reject request {{title}}",
+      "emptyTitle": "No requests found",
+      "emptyDesc": "Try changing your filters."
+    },
+    "detail": {
+      "modalTitle": "Request Detail",
+      "owner": "Requester",
+      "category": "Category",
+      "createdAt": "Created At",
+      "approvedAt": "Approved At",
+      "rejectedAt": "Rejected At",
+      "description": "Description",
+      "rejectionReason": "Rejection Reason"
+    },
+    "approve": {
+      "title": "Approve Request",
+      "message": "The request titled {{title}} will be approved. This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Approve",
+      "successToast": "Request approved."
+    },
+    "reject": {
+      "title": "Reject Request",
+      "reasonLabel": "Rejection Reason",
+      "reasonPlaceholder": "Explain why this request is being rejected...",
+      "cancel": "Cancel",
+      "confirm": "Reject",
+      "charCount": "{{current}}/{{max}}",
+      "successToast": "Request rejected.",
+      "validation": {
+        "required": "Rejection reason is required.",
+        "min": "Rejection reason must be at least 10 characters.",
+        "max": "Rejection reason cannot exceed 500 characters."
+      }
+    }
+  },
+  "users": {
+    "page": {
+      "title": "User Management",
+      "subtitle": "View and manage admin panel users.",
+      "addUser": "New User"
+    },
+    "table": {
+      "colUser": "User",
+      "colRole": "Role",
+      "colId": "ID",
+      "colActions": "Actions",
+      "self": "You",
+      "edit": "Edit",
+      "delete": "Delete",
+      "cantDeleteSelf": "You cannot delete yourself",
+      "emptyTitle": "No users found"
+    },
+    "roles": {
+      "Admin": "Admin",
+      "Moderator": "Moderator",
+      "Viewer": "Viewer"
+    },
+    "form": {
+      "addTitle": "New User",
+      "editTitle": "Edit User",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "John Doe",
+      "emailLabel": "Email",
+      "emailPlaceholder": "john@company.com",
+      "passwordLabel": "Password",
+      "passwordOptional": "(leave blank to keep unchanged)",
+      "passwordPlaceholderNew": "At least 6 characters",
+      "passwordPlaceholderEdit": "••••••",
+      "roleLabel": "Role",
+      "cancel": "Cancel",
+      "submit": "Save",
+      "create": "Create",
+      "validation": {
+        "nameRequired": "Full name is required.",
+        "emailRequired": "Email is required.",
+        "emailInvalid": "Please enter a valid email.",
+        "passwordRequired": "Password is required.",
+        "passwordMin": "Password must be at least 6 characters."
+      }
+    },
+    "delete": {
+      "title": "Delete User",
+      "message": "{{name}} will be permanently deleted. This action cannot be undone.",
+      "cancel": "Cancel",
+      "confirm": "Delete"
+    },
+    "toast": {
+      "created": "User created.",
+      "updated": "User updated.",
+      "deleted": "User deleted.",
+      "error": "Action failed.",
+      "deleteError": "Delete failed."
+    }
+  },
+  "pagination": {
+    "info": "Showing {{from}}–{{to}} of {{total}} results",
+    "prev": "Previous page",
+    "next": "Next page",
+    "page": "Page {{n}}"
+  },
+  "errors": {
+    "unexpectedTitle": "Unexpected Error",
+    "unexpectedMsg": "Something went wrong.",
+    "notFoundTitle": "404 - Page Not Found",
+    "notFoundMsg": "The page you're looking for doesn't exist.",
+    "unauthorizedTitle": "401 - Unauthorized",
+    "unauthorizedMsg": "You need to log in to view this page.",
+    "serverErrorTitle": "500 - Server Error",
+    "serverErrorMsg": "We're having trouble on our end.",
+    "tryAgain": "Try Again",
+    "backHome": "Back to Home"
+  },
+  "notFound": {
+    "label": "Error 404",
+    "heading": "Oops!",
+    "title": "Page Not Found",
+    "description": "The page you're looking for might have been removed, had its name changed, or is temporarily unavailable.",
+    "goBack": "Go Back",
+    "goHome": "Go to Home"
+  }
+}

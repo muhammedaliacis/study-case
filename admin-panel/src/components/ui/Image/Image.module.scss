@@ -1,0 +1,39 @@
+.imageContainer {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+
+  &.blur .image {
+    filter: blur(20px);
+    transform: scale(1.1);
+  }
+
+  &.loaded .image {
+    filter: blur(0);
+    transform: scale(1);
+  }
+
+  &.loaded .placeholder {
+    opacity: 0;
+  }
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: filter 0.3s ease-out, transform 0.3s ease-out;
+  will-change: filter, transform;
+}
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: blur(20px);
+  transform: scale(1.1);
+  transition: opacity 0.3s ease-out;
+  pointer-events: none;
+}

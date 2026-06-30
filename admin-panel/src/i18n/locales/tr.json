@@ -1,0 +1,230 @@
+{
+  "common": {
+    "save": "Kaydet",
+    "create": "Oluştur",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "close": "Kapat",
+    "loading": "Yükleniyor...",
+    "error": "Bir hata oluştu."
+  },
+  "auth": {
+    "title": "Yönetici Girişi",
+    "subtitle": "Devam etmek için hesabınıza giriş yapın.",
+    "emailLabel": "E-posta",
+    "emailPlaceholder": "ornek@sirket.com",
+    "passwordLabel": "Şifre",
+    "passwordPlaceholder": "••••••••",
+    "submitBtn": "Giriş Yap",
+    "testAccounts": "Test hesapları",
+    "validation": {
+      "emailRequired": "E-posta zorunludur.",
+      "emailInvalid": "Geçerli bir e-posta adresi girin.",
+      "passwordRequired": "Şifre zorunludur.",
+      "passwordMin": "Şifre en az 4 karakter olmalıdır."
+    }
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "pendingTasks": "Bekleyen Talepler",
+    "allTasks": "Tüm Talepler",
+    "users": "Kullanıcılar",
+    "logout": "Çıkış Yap",
+    "menuOpen": "Menüyü aç",
+    "menuClose": "Menüyü kapat",
+    "mainMenu": "Ana menü"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "pendingStat": "Bekleyen Talepler",
+    "approvedStat": "Bugün Onaylanan",
+    "rejectedStat": "Bugün Reddedilen",
+    "loadError": "Veriler yüklenirken bir hata oluştu.",
+    "priorityChart": {
+      "title": "Öncelik dağılımı",
+      "total": "{{count}} toplam",
+      "empty": "Bekleyen talep bulunmuyor."
+    },
+    "recentActivity": {
+      "title": "Bugünkü Aktivite",
+      "empty": "Bugün henüz işlem yapılmadı."
+    }
+  },
+  "tasks": {
+    "priority": {
+      "urgent": "Acil",
+      "high": "Yüksek",
+      "normal": "Normal",
+      "low": "Düşük"
+    },
+    "status": {
+      "pending": "Bekliyor",
+      "approved": "Onaylandı",
+      "rejected": "Reddedildi"
+    },
+    "loadError": "Talepler yüklenirken bir hata oluştu.",
+    "allTasksPage": {
+      "title": "Tüm Talepler",
+      "subtitle": "Sisteme girilen tüm talepler ve durumları.",
+      "totalBadge": "{{count}} talep"
+    },
+    "pendingTasksPage": {
+      "title": "Bekleyen Talepler",
+      "subtitle": "İncelemenizi bekleyen talepler.",
+      "totalBadge": "{{count}} talep"
+    },
+    "categories": {
+      "technical-support": "Teknik Destek",
+      "leave-request": "İzin Talebi",
+      "purchase": "Satın Alma",
+      "other": "Diğer"
+    },
+    "filters": {
+      "searchPlaceholder": "Başlık veya talep sahibi ara...",
+      "allPriorities": "Tüm Öncelikler",
+      "allStatuses": "Tüm Durumlar",
+      "allCategories": "Tüm Kategoriler",
+      "sortNewest": "En yeni",
+      "sortOldest": "En eski",
+      "sortNewestAria": "En eskiye göre sırala",
+      "sortOldestAria": "En yeniye göre sırala",
+      "priorityAria": "Öncelik filtrele",
+      "statusAria": "Durum filtrele",
+      "categoryAria": "Kategori filtrele",
+      "reset": "Temizle"
+    },
+    "table": {
+      "colRequest": "Talep",
+      "colOwner": "Talep Sahibi",
+      "colPriority": "Öncelik",
+      "colStatus": "Durum",
+      "colDate": "Tarih",
+      "colActions": "İşlemler",
+      "detail": "Detay",
+      "approve": "Onayla",
+      "reject": "Reddet",
+      "noPermission": "Bu işlem için yetkiniz yok",
+      "approveAria": "{{title}} talebini onayla",
+      "rejectAria": "{{title}} talebini reddet",
+      "emptyTitle": "Talep bulunamadı",
+      "emptyDesc": "Filtrelerinizi değiştirmeyi deneyin."
+    },
+    "detail": {
+      "modalTitle": "Talep Detayı",
+      "owner": "Talep Sahibi",
+      "category": "Kategori",
+      "createdAt": "Oluşturulma",
+      "approvedAt": "Onaylanma",
+      "rejectedAt": "Reddedilme",
+      "description": "Açıklama",
+      "rejectionReason": "Red Sebebi"
+    },
+    "approve": {
+      "title": "Talebi onayla",
+      "message": "{{title}} başlıklı talep onaylanacak. Bu işlem geri alınamaz.",
+      "cancel": "İptal",
+      "confirm": "Onayla",
+      "successToast": "Talep onaylandı."
+    },
+    "reject": {
+      "title": "Talebi Reddet",
+      "reasonLabel": "Red Sebebi",
+      "reasonPlaceholder": "Talebin neden reddedildiğini açıklayın...",
+      "cancel": "İptal",
+      "confirm": "Reddet",
+      "charCount": "{{current}}/{{max}}",
+      "successToast": "Talep reddedildi.",
+      "validation": {
+        "required": "Red sebebi zorunludur.",
+        "min": "Red sebebi en az 10 karakter olmalıdır.",
+        "max": "Red sebebi en fazla 500 karakter olabilir."
+      }
+    }
+  },
+  "users": {
+    "page": {
+      "title": "Kullanıcı yönetimi",
+      "subtitle": "Admin paneli kullanıcılarını görüntüleyin ve yönetin.",
+      "addUser": "Yeni kullanıcı"
+    },
+    "table": {
+      "colUser": "Kullanıcı",
+      "colRole": "Rol",
+      "colId": "ID",
+      "colActions": "İşlemler",
+      "self": "Siz",
+      "edit": "Düzenle",
+      "delete": "Sil",
+      "cantDeleteSelf": "Kendinizi silemezsiniz",
+      "emptyTitle": "Kullanıcı bulunamadı"
+    },
+    "roles": {
+      "Admin": "Admin",
+      "Moderator": "Moderator",
+      "Viewer": "Viewer"
+    },
+    "form": {
+      "addTitle": "Yeni kullanıcı",
+      "editTitle": "Kullanıcıyı düzenle",
+      "nameLabel": "Ad Soyad",
+      "namePlaceholder": "Ali Vural",
+      "emailLabel": "E-posta",
+      "emailPlaceholder": "ali@sirket.com",
+      "passwordLabel": "Şifre",
+      "passwordOptional": "(boş bırakılırsa değişmez)",
+      "passwordPlaceholderNew": "En az 6 karakter",
+      "passwordPlaceholderEdit": "••••••",
+      "roleLabel": "Rol",
+      "cancel": "İptal",
+      "submit": "Kaydet",
+      "create": "Oluştur",
+      "validation": {
+        "nameRequired": "Ad Soyad zorunludur.",
+        "emailRequired": "E-posta zorunludur.",
+        "emailInvalid": "Geçerli bir e-posta girin.",
+        "passwordRequired": "Şifre zorunludur.",
+        "passwordMin": "Şifre en az 6 karakter olmalıdır."
+      }
+    },
+    "delete": {
+      "title": "Kullanıcıyı sil",
+      "message": "{{name}} adlı kullanıcı kalıcı olarak silinecek. Bu işlem geri alınamaz.",
+      "cancel": "İptal",
+      "confirm": "Sil"
+    },
+    "toast": {
+      "created": "Kullanıcı oluşturuldu.",
+      "updated": "Kullanıcı güncellendi.",
+      "deleted": "Kullanıcı silindi.",
+      "error": "İşlem başarısız.",
+      "deleteError": "Silme işlemi başarısız."
+    }
+  },
+  "pagination": {
+    "info": "{{total}} sonuçtan {{from}}–{{to}} arası gösteriliyor",
+    "prev": "Önceki sayfa",
+    "next": "Sonraki sayfa",
+    "page": "Sayfa {{n}}"
+  },
+  "errors": {
+    "unexpectedTitle": "Beklenmedik Hata",
+    "unexpectedMsg": "Bir şeyler ters gitti.",
+    "notFoundTitle": "404 - Sayfa Bulunamadı",
+    "notFoundMsg": "Aradığınız sayfa mevcut değil.",
+    "unauthorizedTitle": "401 - Yetkisiz",
+    "unauthorizedMsg": "Bu sayfayı görüntülemek için giriş yapmanız gerekiyor.",
+    "serverErrorTitle": "500 - Sunucu Hatası",
+    "serverErrorMsg": "Sunucu tarafında bir sorun yaşanıyor.",
+    "tryAgain": "Tekrar Dene",
+    "backHome": "Ana Sayfaya Dön"
+  },
+  "notFound": {
+    "label": "Hata 404",
+    "heading": "Hay Aksi!",
+    "title": "Sayfa Bulunamadı",
+    "description": "Aradığınız sayfa kaldırılmış, adı değiştirilmiş veya geçici olarak kullanılamıyor olabilir.",
+    "goBack": "Geri Dön",
+    "goHome": "Ana Sayfaya Git"
+  }
+}

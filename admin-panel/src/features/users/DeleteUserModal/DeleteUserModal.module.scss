@@ -1,0 +1,27 @@
+@use '@styles/variables' as *;
+
+.message {
+  font-size: $font-size-sm;
+  color: $color-gray-600;
+  line-height: $line-height-relaxed;
+  margin: 0;
+
+  strong {
+    color: $color-gray-900;
+    font-weight: $font-weight-semibold;
+  }
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $spacing-sm;
+  width: 100%;
+
+  > * { width: 100%; justify-content: center; }
+}
+
+.deleteBtn {
+  background: #dc2626 !important;
+  &:hover:not(:disabled) { background: #b91c1c !important; }
+}

@@ -1,0 +1,68 @@
+@use '@styles/variables' as *;
+@use '@styles/mixins' as *;
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: $color-gray-50;
+}
+
+.main {
+  flex: 1;
+  margin-left: $sidebar-width;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  @media (max-width: $breakpoint-md) {
+    margin-left: 0;
+  }
+}
+
+.topbar {
+  display: none;
+
+  @media (max-width: $breakpoint-md) {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    padding: 0 $spacing-md;
+    height: $header-height;
+    background: $color-white;
+    border-bottom: 1px solid $color-border;
+    position: sticky;
+    top: 0;
+    z-index: $z-sticky;
+  }
+}
+
+.menuBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: $color-gray-800;
+  padding: $spacing-xs;
+  border-radius: $radius-md;
+
+  &:hover {
+    background: $color-gray-100;
+  }
+}
+
+.topbarLogo {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-gray-900;
+}
+
+.content {
+  flex: 1;
+  padding: $spacing-xl;
+
+  @media (max-width: $breakpoint-md) {
+    padding: $spacing-md;
+  }
+}

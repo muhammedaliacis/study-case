@@ -1,0 +1,36 @@
+@use '@styles/variables' as *;
+
+.switcher {
+  display: inline-flex;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  background: $color-white;
+}
+
+.btn {
+  height: 28px;
+  padding: 0 $spacing-sm;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  color: $color-gray-500;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: background $transition-base, color $transition-base;
+
+  &:hover:not(.active) {
+    background: $color-gray-50;
+    color: $color-gray-700;
+  }
+
+  &.active {
+    background: $color-gray-900;
+    color: $color-white;
+  }
+
+  & + & {
+    border-left: 1px solid $color-border;
+  }
+}

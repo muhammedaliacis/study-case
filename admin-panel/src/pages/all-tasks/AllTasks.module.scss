@@ -1,0 +1,57 @@
+@use '@styles/variables' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: $spacing-md;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  color: $color-gray-900;
+  margin: 0 0 $spacing-xs;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: $font-size-sm;
+  color: $color-gray-500;
+  margin: 0;
+}
+
+.totalBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: $spacing-xs $spacing-md;
+  background: $color-gray-100;
+  border-radius: $radius-full;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-gray-700;
+  white-space: nowrap;
+  align-self: center;
+}
+
+.toolbar {
+  background: $color-white;
+  border: 1px solid $color-border;
+  border-radius: $radius-xl;
+  padding: $spacing-md;
+}
+.error {
+  padding: $spacing-md;
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  border-radius: $radius-lg;
+  color: #991b1b;
+  font-size: $font-size-sm;
+}
