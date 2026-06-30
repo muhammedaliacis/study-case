@@ -1,0 +1,2 @@
+cd user-panel && npm run build && cd ..
+cd admin-panel && npm run build

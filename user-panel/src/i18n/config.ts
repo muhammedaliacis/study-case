@@ -9,6 +9,7 @@ const DEFAULT_LANG = 'tr';
 
 const savedLang = localStorage.getItem(STORAGE_KEY) ?? DEFAULT_LANG;
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 (i18n as any)
   .use(initReactI18next)
   .init({
@@ -23,6 +24,7 @@ const savedLang = localStorage.getItem(STORAGE_KEY) ?? DEFAULT_LANG;
     },
   });
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 (i18n as any).on('languageChanged', (lng: string) => {
   localStorage.setItem(STORAGE_KEY, lng);
 });

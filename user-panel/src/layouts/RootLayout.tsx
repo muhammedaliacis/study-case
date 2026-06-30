@@ -13,13 +13,12 @@ export default function RootLayout() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const navigate = useNavigate();
   const isAuthenticated = useSelector((state: RootState) => state.auth.isAuthenticated);
+  const closeSidebar = useCallback(() => setSidebarOpen(false), []);
 
   if (!isAuthenticated) {
     navigate(ROUTES.LOGIN, { replace: true });
     return null;
   }
-
-  const closeSidebar = useCallback(() => setSidebarOpen(false), []);
 
   return (
     <div className={styles.layout}>

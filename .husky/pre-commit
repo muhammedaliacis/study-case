@@ -1,0 +1,2 @@
+cd user-panel && npm run lint && cd ..
+cd admin-panel && npm run lint

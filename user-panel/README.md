@@ -16,6 +16,17 @@ npm run build            # production build
 
 ---
 
+## Git Hooks (Husky)
+
+`npm install` sonrası Husky otomatik aktif olur (root'taki `.husky/` ortak hook dizinini kullanır).
+
+| Hook | Çalışma zamanı | Komut |
+|------|----------------|-------|
+| `pre-commit` | Her commit öncesi | Her iki panel için `eslint .` |
+| `pre-push` | Her push öncesi | Her iki panel için `tsc -b && vite build` |
+
+---
+
 ## Test Hesapları
 
 | E-posta | Şifre | Departman |
